@@ -1,0 +1,320 @@
+ <!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Llanto innecesario</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div id="petals"></div>
+
+<div class="intro">
+
+<h1>Llanto innecesario</h1>
+
+<p>
+Hay palabras que nunca debieron esperar tanto para ser dichas...
+</p>
+
+<button id="start">
+Lee esto cuando estés lista...
+</button>
+
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<main id="contenido">
+
+<section class="letter">
+
+<h2>Alexandra...</h2>
+
+<p>
+
+No sabía cómo empezar esta carta.
+
+La verdad la escribí muchas veces.
+
+Borré párrafos completos porque sentía que ninguna palabra alcanzaba para explicar lo arrepentido que estoy.
+
+Y aun así aquí estoy...
+
+intentándolo una vez más.
+
+</p>
+
+<p>
+
+Amor...
+
+la noche pasada causé un conflicto que hasta este momento sigo sin saber cómo remediar.
+
+Y sinceramente...
+
+creo que hice que pensaras en dejarme.
+
+No puedo decir que no lo entiendo.
+
+Porque si alguien deja de sentirse cómoda en un lugar, por más recuerdos bonitos que existan, también importa pensar en el futuro.
+
+Y eso me duele...
+
+porque siento que fui yo quien provocó que llegaras a pensar eso.
+
+</p>
+
+<p>
+
+No quiero justificarme.
+
+Solo quiero explicarte lo que pasó por mi cabeza.
+
+Nunca había reaccionado de esa manera contigo.
+
+Y cuando terminé de leer nuestra conversación otra vez...
+
+me di cuenta de la tristeza que había provocado.
+
+No me gustó verme así.
+
+No me gustó hacerte sentir así.
+
+</p>
+
+<p>
+
+Lo peor de todo es que tú sí me explicaste las cosas.
+
+Solo que yo decidí darle más importancia a mi enojo que a tus palabras.
+
+Y eso estuvo mal.
+
+Muy mal.
+
+</p>
+
+<p>
+
+Hoy por la mañana no te escribí.
+
+No fue orgullo.
+
+Fue vergüenza.
+
+Vergüenza de llegar como si nada hubiera pasado.
+
+Vergüenza porque sabía perfectamente lo que había hecho.
+
+Y además tú me habías dicho que ibas a estar ocupada.
+
+No quería molestarte más.
+
+</p>
+
+<p>
+
+Últimamente has estado triste muchas veces.
+
+Y duele admitirlo...
+
+pero muchas de esas veces fui yo quien causó esa tristeza.
+
+No sabes cuánto me pesa escribir esto.
+
+Porque siento que me has perdonado demasiadas cosas.
+
+Y aun así vuelvo a cometer errores.
+
+</p>
+
+<p>
+
+¿Sabes qué es lo que más me duele?
+
+Que yo digo que no quiero perderte...
+
+pero mis acciones terminan demostrando lo contrario.
+
+Y eso es lo que más quiero cambiar.
+
+</p>
+
+<p>
+
+No hice esta página para convencerte de quedarte.
+
+La hice porque quería que supieras todo lo que no pude decir de la manera correcta.
+
+</p>
+
+</section>
+
+<section class="hidden">
+
+<h2> Asi estoy:</h2>
+
+<div class="card">
+
+<button onclick="showImage('img1')">
+Mi cocoro:
+</button>
+
+<img id="img1" src="assets/imagen1.jpg">
+
+</div>
+
+<div class="card">
+
+<button onclick="showImage('img2')">
+Tal vez esto explique cómo me siento
+</button>
+
+<img id="img2" src="assets/imagen2.jpg">
+
+</div>
+
+<div class="card">
+
+<button onclick="showImage('img3')">
+Por mi culpa ando asi:
+</button>
+
+<img id="img3" src="assets/imagen3.jpg">
+
+</div>
+
+</section>
+
+<section class="letters">
+
+<h2>Cartas</h2>
+
+<div class="envelope" onclick="openLetter(this)">
+
+💌
+
+<div class="inside">
+
+Lo siento.
+
+</div>
+
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+
+💌
+
+<div class="inside">
+
+Gracias por seguir aquí.
+
+</div>
+
+</div>
+
+<div class="envelope" onclick="openLetter(this)">
+
+💌
+
+<div class="inside">
+
+Prometo demostrar más con acciones.
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contador">
+
+<h2>Desde aquella discusión...</h2>
+
+<h1 id="timer">00:00:00</h1>
+
+<p>
+
+Y sigo arrepintiéndome igual que en el primer minuto.
+
+</p>
+
+</section>
+
+<section class="frases">
+
+<span>
+"Ojalá pudiera regresar unas horas..."
+</span>
+
+<span>
+"No me gustó la persona que fui esa noche."
+</span>
+
+<span>
+"Las disculpas pesan menos cuando se repiten."
+</span>
+
+<span>
+"Quiero demostrarlo con acciones."
+</span>
+
+<span>
+"No quiero perder nuestro futuro."
+</span>
+
+</section>
+
+<section class="final">
+
+<h1>
+
+No hice esta página para convencerte de quedarte.
+
+</h1>
+
+<p>
+
+La hice porque quería que supieras todo lo que no pude decir de la manera correcta.
+
+</p>
+
+<button class="love">
+
+❤️ Perdón
+
+</button>
+
+<h2>
+
+Con toda la pena y amor
+
+</h2>
+
+<h1>
+
+Aldahir
+
+</h1>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
